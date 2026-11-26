@@ -2471,10 +2471,32 @@ a:focus-visible {
 .dusk-case .dusk-cover-copy h1{font-size:clamp(54px,6vw,88px);line-height:1;letter-spacing:-3px;font-weight:600;color:#292735;margin:0 0 20px}
 .dusk-case .dusk-cover-copy .dusk-lead{font-size:19px;line-height:1.5;color:#535365;margin:0;max-width:290px}
 .dusk-case .dusk-cover-art{position:relative;min-width:0;overflow:hidden;margin-top:44px}
-.dusk-case .dusk-cover-art img{display:block;width:112%;max-width:none;height:auto;mix-blend-mode:normal;border-radius:16px 0 0 0}
+.dusk-case .dusk-hero-device{position:relative;width:112%;max-width:none;aspect-ratio:946 / 673}
+.dusk-case .dusk-hero-frame{display:block;width:100%;height:auto}
+.dusk-case .dusk-hero-screen{position:absolute;left:1.4799154334%;top:2.0802377415%;width:97.0401691332%;height:95.8395245171%;display:block;object-fit:cover;object-position:left top;border-radius:0.87146% / 1.24031%;background:#eee8f8}
 .dusk-case .dusk-project-meta{margin:32px 0 0}
-@media(max-width:850px){.dusk-case .dusk-cover{min-height:390px;aspect-ratio:1.8;grid-template-columns:38% 62%}.dusk-case .dusk-cover-copy{padding:32px 18px 36px 28px}.dusk-case .dusk-cover-copy .dusk-lead{font-size:17px}.dusk-case .dusk-cover-copy h1{font-size:58px}.dusk-case .dusk-cover-art{margin-top:36px}.dusk-case .dusk-cover-art img{width:135%}}
-@media(max-width:600px){.dusk-case .dusk-cover{display:flex;flex-direction:column;aspect-ratio:auto;min-height:0;border-radius:16px}.dusk-case .dusk-cover-copy{align-self:stretch;padding:32px 26px 26px}.dusk-case .dusk-cover-copy .eyebrow{max-width:none;margin-bottom:16px}.dusk-case .dusk-cover-copy h1{font-size:60px;margin-bottom:14px}.dusk-case .dusk-cover-copy .dusk-lead{max-width:none;font-size:18px}.dusk-case .dusk-cover-art{margin:0 0 0 20px;height:280px}.dusk-case .dusk-cover-art img{width:100%}}
+@media(max-width:850px){.dusk-case .dusk-cover{min-height:390px;aspect-ratio:1.8;grid-template-columns:38% 62%}.dusk-case .dusk-cover-copy{padding:32px 18px 36px 28px}.dusk-case .dusk-cover-copy .dusk-lead{font-size:17px}.dusk-case .dusk-cover-copy h1{font-size:58px}.dusk-case .dusk-cover-art{margin-top:36px}.dusk-case .dusk-hero-device{width:135%}}
+@media(max-width:600px){.dusk-case .dusk-cover{display:flex;flex-direction:column;aspect-ratio:auto;min-height:0;border-radius:16px}.dusk-case .dusk-cover-copy{align-self:stretch;padding:32px 26px 26px}.dusk-case .dusk-cover-copy .eyebrow{max-width:none;margin-bottom:16px}.dusk-case .dusk-cover-copy h1{font-size:60px;margin-bottom:14px}.dusk-case .dusk-cover-copy .dusk-lead{max-width:none;font-size:18px}.dusk-case .dusk-cover-art{margin:0 0 0 20px;height:280px}.dusk-case .dusk-hero-device{width:100%}}
+
+/* Keep the cover within its container before changing the narrow-screen composition. */
+.dusk-case .dusk-cover{width:100%;min-width:0;grid-template-columns:minmax(0,35fr) minmax(0,65fr)}
+/* Use the same cover composition on narrow and wide desktop windows. */
+  .dusk-case .dusk-cover{min-height:0;aspect-ratio:2.18;grid-template-columns:minmax(0,32fr) minmax(0,68fr)}
+  .dusk-case .dusk-cover-copy{padding:28px 18px 32px 28px}
+  .dusk-case .dusk-cover-copy h1{font-size:clamp(48px,6vw,66px);margin-bottom:16px}
+  .dusk-case .dusk-cover-copy .eyebrow{font-size:9px;letter-spacing:1.2px;margin-bottom:16px}
+  .dusk-case .dusk-cover-copy .dusk-lead{font-size:17px}
+  .dusk-case .dusk-cover-art{margin-top:28px}
+  .dusk-case .dusk-hero-device{width:110%}
+@media(max-width:760px){
+  .dusk-case .dusk-cover{display:flex;flex-direction:column;aspect-ratio:auto;min-height:0}
+  .dusk-case .dusk-cover-copy{align-self:stretch;padding:28px 26px 24px}
+  .dusk-case .dusk-cover-copy .eyebrow{max-width:none;margin-bottom:14px}
+  .dusk-case .dusk-cover-copy h1{font-size:56px;margin-bottom:12px}
+  .dusk-case .dusk-cover-copy .dusk-lead{max-width:none;font-size:17px}
+  .dusk-case .dusk-cover-art{margin:0 20px 20px;height:auto;flex:none}
+  .dusk-case .dusk-hero-device{width:100%}
+}
 
 /* Design decisions: open layout with explanation beside the existing artwork. */
 .dusk-case .design-decisions{width:100%;max-width:none;margin:36px 0 0;gap:64px}
@@ -3122,3 +3144,32 @@ a:hover .inline-link-arrow[data-direction=right],a:focus-visible .inline-link-ar
 
 /* Keep the work-log introduction from ending in a short orphan line. */
 .dusk-case #product .worklog-gallery>.report-walkthrough-intro{text-wrap:pretty}
+
+/* Dusk intro loops, first item of 01 Overview (inside the column next to Contents): A (sidebar, tall) | D on top, B + C below.
+   Design size 1178 x 776. The whole block is capped by the window height so all four loops fit on one screen. */
+.dusk-case .dusk-intro-loops{--loops-r:1.5196;display:grid;grid-template-columns:minmax(0,341.8fr) minmax(0,820.2fr);gap:16px;width:min(100%,calc((100vh - 110px) * var(--loops-r)));aspect-ratio:var(--loops-r);margin:20px 0 56px}
+.dusk-case .dusk-loop-right{display:grid;grid-template-rows:minmax(0,340.8fr) minmax(0,418.4fr);gap:16px;min-width:0;min-height:0}
+.dusk-case .dusk-loop-pair{display:grid;grid-template-columns:minmax(0,369fr) minmax(0,435.1fr);gap:16px;min-height:0}
+.dusk-case .dusk-loop{position:relative;min-width:0;min-height:0;overflow:hidden;border-radius:20px;background:#f1e7f4}
+.dusk-case .dusk-loop video{position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);display:block;object-fit:cover} /* 1px bleed: no hairline of tile colour at fractional widths */
+@supports (height:100svh){.dusk-case .dusk-intro-loops{width:min(100%,calc((100svh - 110px) * var(--loops-r)))}}
+@media(max-width:700px){
+  .dusk-case .dusk-intro-loops{display:block;width:100%;aspect-ratio:auto}
+  .dusk-case .dusk-loop{border-radius:16px;margin-top:12px}
+  .dusk-case .dusk-loop-right,.dusk-case .dusk-loop-pair{display:block}
+  .dusk-case .dusk-loop-sidebar{aspect-ratio:852 / 1936;width:60%;margin-inline:auto}
+  .dusk-case .dusk-loop-entry{aspect-ratio:2166 / 900}
+  .dusk-case .dusk-loop-account{aspect-ratio:1344 / 1524;width:80%;margin-inline:auto}
+  .dusk-case .dusk-loop-mascot{aspect-ratio:936 / 900}
+}
+/* Dusk intro loops frame (option 3, line C): 5px white mat + 1px light grey line.
+   Tiles scaled down together so the visible gap between frames stays 16px; total block size unchanged. */
+.dusk-case .dusk-intro-loops{padding:6px;box-sizing:border-box;grid-template-columns:minmax(0,298.8fr) minmax(0,711.2fr);gap:28px}
+.dusk-case .dusk-loop-right{grid-template-rows:minmax(0,295.5fr) minmax(0,355.5fr);gap:28px}
+.dusk-case .dusk-loop-pair{grid-template-columns:minmax(0,313.5fr) minmax(0,369.7fr);gap:28px}
+.dusk-case .dusk-loop{box-shadow:0 0 0 5px #fff,0 0 0 6px #E7E7EA,0 10px 26px -6px rgba(50,36,110,.12)}
+@media(max-width:700px){
+  .dusk-case .dusk-intro-loops{padding:0}
+  .dusk-case .dusk-loop{margin-top:24px}
+  .dusk-case .dusk-loop-entry,.dusk-case .dusk-loop-mascot{width:calc(100% - 12px);margin-inline:auto}
+}

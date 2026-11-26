@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="946" height="673" viewBox="0 0 946 673">
+<defs><mask id="device-bezel" maskUnits="userSpaceOnUse" x="0" y="0" width="946" height="673"><rect width="946" height="673" fill="white"/><rect x="14" y="14" width="918" height="645" rx="8" fill="black"/></mask></defs>
+<g mask="url(#device-bezel)"><path d="M923.5 0.5H22.5C10.3497 0.5 0.5 10.3497 0.5 22.5V650.5C0.5 662.65 10.3497 672.5 22.5 672.5H923.5C935.65 672.5 945.5 662.65 945.5 650.5V22.5C945.5 10.3497 935.65 0.5 923.5 0.5Z" fill="#C8CBD0" stroke="#B6BAC0" />
+<path d="M924 3H22C11.5066 3 3 11.5066 3 22V651C3 661.493 11.5066 670 22 670H924C934.493 670 943 661.493 943 651V22C943 11.5066 934.493 3 924 3Z" fill="#242424" />
+</g>
+</svg>
