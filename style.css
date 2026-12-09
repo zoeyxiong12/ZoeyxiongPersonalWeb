@@ -2472,7 +2472,7 @@ a:focus-visible {
 .dusk-case .dusk-cover-copy .dusk-lead{font-size:19px;line-height:1.5;color:#535365;margin:0;max-width:290px}
 .dusk-case .dusk-cover-art{position:relative;min-width:0;overflow:hidden;margin-top:44px}
 .dusk-case .dusk-hero-device{position:relative;width:112%;max-width:none;aspect-ratio:946 / 673}
-.dusk-case .dusk-hero-frame{display:block;width:100%;height:auto}
+.dusk-case .dusk-hero-frame{position:relative;z-index:2;display:block;width:100%;height:auto;pointer-events:none}
 .dusk-case .dusk-hero-screen{position:absolute;left:1.4799154334%;top:2.0802377415%;width:97.0401691332%;height:95.8395245171%;display:block;object-fit:cover;object-position:left top;border-radius:0.87146% / 1.24031%;background:#eee8f8}
 .dusk-case .dusk-project-meta{margin:32px 0 0}
 @media(max-width:850px){.dusk-case .dusk-cover{min-height:390px;aspect-ratio:1.8;grid-template-columns:38% 62%}.dusk-case .dusk-cover-copy{padding:32px 18px 36px 28px}.dusk-case .dusk-cover-copy .dusk-lead{font-size:17px}.dusk-case .dusk-cover-copy h1{font-size:58px}.dusk-case .dusk-cover-art{margin-top:36px}.dusk-case .dusk-hero-device{width:135%}}
@@ -2499,7 +2499,7 @@ a:focus-visible {
 }
 
 /* Show the complete Capture-to-Report demo, including the bottom action bar. */
-.dusk-case .dusk-hero-screen{object-fit:contain;object-position:center}
+.dusk-case .dusk-hero-screen{z-index:1;object-fit:contain;object-position:center;border-radius:1.9607843137% / 2.7906976744%}
 @media(min-width:761px){
   .dusk-case .dusk-cover{aspect-ratio:2 / 1}
   .dusk-case .dusk-cover-art{margin:0;padding:28px 28px 28px 0;container-type:size;display:grid;place-items:center}
