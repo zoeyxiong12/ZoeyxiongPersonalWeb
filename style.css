@@ -2498,6 +2498,14 @@ a:focus-visible {
   .dusk-case .dusk-hero-device{width:100%}
 }
 
+/* Show the complete Capture-to-Report demo, including the bottom action bar. */
+.dusk-case .dusk-hero-screen{object-fit:contain;object-position:center}
+@media(min-width:761px){
+  .dusk-case .dusk-cover{aspect-ratio:2 / 1}
+  .dusk-case .dusk-cover-art{margin:0;padding:28px 28px 28px 0;container-type:size;display:grid;place-items:center}
+  .dusk-case .dusk-hero-device{width:min(100cqw,calc(100cqh * 946 / 673));max-width:100%}
+}
+
 /* Design decisions: open layout with explanation beside the existing artwork. */
 .dusk-case .design-decisions{width:100%;max-width:none;margin:36px 0 0;gap:64px}
 .dusk-case .design-decision{display:block;box-sizing:border-box;padding:0;margin:0;border:0;border-radius:0;background:transparent;box-shadow:none}
