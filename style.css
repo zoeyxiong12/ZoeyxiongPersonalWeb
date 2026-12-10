@@ -2501,9 +2501,26 @@ a:focus-visible {
 /* Show the complete Capture-to-Report demo, including the bottom action bar. */
 .dusk-case .dusk-hero-screen{z-index:1;object-fit:contain;object-position:center;border-radius:1.9607843137% / 2.7906976744%}
 @media(min-width:761px){
-  .dusk-case .dusk-cover{aspect-ratio:2 / 1}
-  .dusk-case .dusk-cover-art{margin:0;padding:28px 28px 28px 0;container-type:size;display:grid;place-items:center}
+  .dusk-case .dusk-cover{aspect-ratio:2.25 / 1}
+  .dusk-case .dusk-cover-art{margin:0;padding:44px 44px 44px 0;container-type:size;display:grid;place-items:center end}
   .dusk-case .dusk-hero-device{width:min(100cqw,calc(100cqh * 946 / 673));max-width:100%}
+}
+
+/* Give narrow windows more room; keep wide covers slightly shallower. */
+@media(min-width:761px) and (max-width:1100px){
+  .dusk-case .dusk-cover{aspect-ratio:2 / 1}
+}
+@media(min-width:1400px){
+  .dusk-case .dusk-cover{aspect-ratio:2.35 / 1}
+}
+
+/* Preserve the bottom-left composition as the cover scales. */
+@media(min-width:761px){
+  .dusk-case .dusk-cover{container-type:inline-size}
+  .dusk-case .dusk-cover-copy{align-self:end;padding:clamp(28px,3cqw,45px) clamp(18px,2cqw,30px) clamp(32px,4cqw,60px) clamp(28px,3cqw,45px)}
+  .dusk-case .dusk-cover-copy .eyebrow{font-size:clamp(9px,.9cqw,14px);letter-spacing:.12em;margin-bottom:clamp(16px,1.6cqw,24px);max-width:none}
+  .dusk-case .dusk-cover-copy h1{font-size:clamp(48px,6.4cqw,98px);letter-spacing:-.04em;margin-bottom:clamp(18px,1.8cqw,27px)}
+  .dusk-case .dusk-cover-copy .dusk-lead{font-size:clamp(17px,1.75cqw,27px);max-width:none;line-height:1.45}
 }
 
 /* Design decisions: open layout with explanation beside the existing artwork. */
