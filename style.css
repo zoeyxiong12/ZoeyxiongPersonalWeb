@@ -3198,3 +3198,17 @@ a:hover .inline-link-arrow[data-direction=right],a:focus-visible .inline-link-ar
   .dusk-case .dusk-loop{margin-top:24px}
   .dusk-case .dusk-loop-entry,.dusk-case .dusk-loop-mascot{width:calc(100% - 12px);margin-inline:auto}
 }
+
+/* Approved Dusk result panel. */
+
+.dusk-case .dusk-intro-result{box-sizing:border-box;width:100%;max-width:640px;margin:36px 0 0;padding:24px 32px 28px;border:0;border-radius:16px;background:linear-gradient(100deg,#f8f0f5 0%,#f1eef9 45%,rgba(241,238,249,0) 100%);color:#292735}
+.dusk-case .dusk-result-label{font-size:11px;font-weight:600;line-height:1.5;letter-spacing:.08em;text-transform:uppercase;color:#72678a;margin:0 0 16px}
+.dusk-case .dusk-result-layout{display:block}
+.dusk-case .dusk-result-layout h3{font-size:clamp(19px,1.55vw,23px);line-height:1.4;letter-spacing:0;font-weight:500;color:#4d465b;margin:0 0 12px}
+.dusk-case .dusk-result-metric h3 strong{font-weight:600;letter-spacing:0;color:#7657ac;font-variant-numeric:lining-nums tabular-nums}
+.dusk-case .dusk-result-layout p{font-size:15px;line-height:1.6;letter-spacing:0;color:#6d6677;margin:0;max-width:none}
+.dusk-case .dusk-result-metric .dusk-result-time{font-size:15px;line-height:1.6;font-weight:400;letter-spacing:0;color:#6d6677;font-variant-numeric:normal}
+.dusk-case .dusk-result-time span{display:inline-block;margin:0 8px;color:#a598b6}
+.dusk-case .dusk-result-note{font-size:13px;line-height:1.6;color:#797380;margin:10px 0 8px;padding-left:12px;max-width:none}
+@media(max-width:1000px){.dusk-case .dusk-result-layout{gap:28px}.dusk-case .dusk-intro-result{padding:24px}.dusk-case .dusk-result-layout p{font-size:15px}}
+@media(max-width:600px){.dusk-case .dusk-intro-result{margin-top:32px;padding:24px}.dusk-case .dusk-result-layout{grid-template-columns:1fr;gap:24px}.dusk-case .dusk-result-layout h3{font-size:20px}.dusk-case .dusk-result-note{font-size:12px}}
