@@ -3199,8 +3199,8 @@ a:hover .inline-link-arrow[data-direction=right],a:focus-visible .inline-link-ar
   .dusk-case .dusk-loop-entry,.dusk-case .dusk-loop-mascot{width:calc(100% - 12px);margin-inline:auto}
 }
 
-/* Approved Dusk result panel. */
-
+/* Local draft: a compact result panel with a fading background. */
+.dusk-case .dusk-project-meta{grid-template-columns:1.2fr 1.15fr 1.25fr 1fr;margin-top:28px;gap:24px 36px;scroll-margin-top:28px}
 .dusk-case .dusk-intro-result{box-sizing:border-box;width:100%;max-width:640px;margin:36px 0 0;padding:24px 32px 28px;border:0;border-radius:16px;background:linear-gradient(100deg,#f8f0f5 0%,#f1eef9 45%,rgba(241,238,249,0) 100%);color:#292735}
 .dusk-case .dusk-result-label{font-size:11px;font-weight:600;line-height:1.5;letter-spacing:.08em;text-transform:uppercase;color:#72678a;margin:0 0 16px}
 .dusk-case .dusk-result-layout{display:block}
@@ -3210,8 +3210,24 @@ a:hover .inline-link-arrow[data-direction=right],a:focus-visible .inline-link-ar
 .dusk-case .dusk-result-metric .dusk-result-time{font-size:15px;line-height:1.6;font-weight:400;letter-spacing:0;color:#6d6677;font-variant-numeric:normal}
 .dusk-case .dusk-result-time span{display:inline-block;margin:0 8px;color:#a598b6}
 .dusk-case .dusk-result-note{font-size:13px;line-height:1.6;color:#797380;margin:10px 0 8px;padding-left:12px;max-width:none}
-@media(max-width:1000px){.dusk-case .dusk-result-layout{gap:28px}.dusk-case .dusk-intro-result{padding:24px}.dusk-case .dusk-result-layout p{font-size:15px}}
-@media(max-width:600px){.dusk-case .dusk-intro-result{margin-top:32px;padding:24px}.dusk-case .dusk-result-layout{grid-template-columns:1fr;gap:24px}.dusk-case .dusk-result-layout h3{font-size:20px}.dusk-case .dusk-result-note{font-size:12px}}
+@media(max-width:1000px){.dusk-case .dusk-project-meta{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}.dusk-case .dusk-result-layout{gap:28px}.dusk-case .dusk-intro-result{padding:24px}.dusk-case .dusk-result-layout p{font-size:15px}}
+@media(max-width:600px){.dusk-case .dusk-project-meta{grid-template-columns:1fr;gap:20px}.dusk-case .dusk-intro-result{margin-top:32px;padding:24px}.dusk-case .dusk-result-layout{grid-template-columns:1fr;gap:24px}.dusk-case .dusk-result-layout h3{font-size:20px}.dusk-case .dusk-result-note{font-size:12px}}
+
+/* Local walkthrough draft: the existing interface recordings lead the story. */
+.dusk-case #product .walkthrough-video-title{font-size:clamp(27px,2.5vw,36px);line-height:1.25;letter-spacing:-.6px;font-weight:600;color:#292735;margin:0 0 14px;max-width:760px}
+.dusk-case #product .walkthrough-video-intro{font-size:16px;line-height:1.65;color:#626a75;max-width:640px;margin:0 0 36px}
+.dusk-case #product .walkthrough-video-row{display:grid;grid-template-columns:minmax(0,2.5fr) minmax(240px,1fr);gap:36px;align-items:center;margin:0 0 64px}
+.dusk-case #product .walkthrough-video-figure{min-width:0;margin:0}
+.dusk-case #product .walkthrough-video-frame{display:grid;place-items:center;padding:14px;border:1px solid #eae5f1;border-radius:18px;background:#f5f0fa;overflow:hidden}
+.dusk-case #product .walkthrough-video-frame video{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;border-radius:8px}
+.dusk-case #product .walkthrough-video-figure figcaption{font-size:12px;line-height:1.5;color:#8a8195;margin:10px 0 0}
+.dusk-case #product .walkthrough-video-copy{min-width:0;padding-bottom:28px}
+.dusk-case #product .walkthrough-video-step{font-size:12px;font-weight:500;line-height:1.5;letter-spacing:.1em;color:#8d7bab;margin-bottom:14px}
+.dusk-case #product .walkthrough-video-copy h3{font-size:clamp(21px,1.65vw,26px);font-weight:600;line-height:1.3;letter-spacing:-.3px;color:#292735;margin:0 0 16px}
+.dusk-case #product .walkthrough-video-copy p{font-size:15px;line-height:1.7;color:#626a75;margin:0;max-width:330px}
+@media(max-width:1100px){.dusk-case #product .walkthrough-video-row{grid-template-columns:minmax(0,2fr) minmax(210px,1fr);gap:24px}}
+@media(max-width:850px){.dusk-case #product .walkthrough-video-row{grid-template-columns:1fr;gap:20px;margin-bottom:48px}.dusk-case #product .walkthrough-video-copy{padding:0;grid-row:1}.dusk-case #product .walkthrough-video-copy h3{font-size:24px;margin-bottom:12px}.dusk-case #product .walkthrough-video-copy p{max-width:620px}.dusk-case #product .walkthrough-video-step{margin-bottom:8px}.dusk-case #product .walkthrough-video-frame{padding:10px;border-radius:14px}}
+@media(max-width:540px){.dusk-case #product .walkthrough-video-copy h3{font-size:22px}.dusk-case #product .walkthrough-video-title{font-size:28px}.dusk-case #product .walkthrough-video-frame{padding:6px;border-radius:12px}.dusk-case #product .walkthrough-video-frame video{border-radius:6px}}
 
 /* Project hero introduction: two lines within the existing composition. */
 .dusk-case .dusk-cover-copy .dusk-lead-two-lines span{display:block;white-space:nowrap}

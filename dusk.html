@@ -11,7 +11,85 @@
             y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         })(window, document, "clarity", "script", "yv1150ggmt");
     </script>
-<link rel="stylesheet" href="assets/dusk-walkthrough.css?v=20261212-user-capture-v2" /></head
+<link rel="stylesheet" href="assets/dusk-walkthrough-flow-preview.css?v=20261212-flow" /><style>.dusk-case #product.walkthrough-preview .walkthrough-video-frame{aspect-ratio:2252/1582}.walkthrough-start-poster{object-fit:cover}</style><style>
+.dusk-case #product.walkthrough-preview .walkthrough-problem{font-size:16px;line-height:1.6;font-style:italic;color:#696273;border-left:2px solid #c8badb;padding:2px 0 2px 14px;margin:40px 0 14px;max-width:760px}
+.dusk-case #product.walkthrough-preview .walkthrough-problem+.walkthrough-video-row{margin-top:0}
+
+/* Header spacing only: chapter → title 24px; title → introduction 12px. */
+.dusk-case #product.walkthrough-preview > .walkthrough-chapter{margin:0 0 24px}
+.dusk-case #product.walkthrough-preview > .walkthrough-video-title{margin-top:0;margin-bottom:12px}
+.dusk-case #product.walkthrough-preview > .walkthrough-video-intro{margin-top:0}
+
+/* Approved walkthrough hierarchy: problem + solution inside, description below. */
+.dusk-case #product.walkthrough-preview > .walkthrough-chapter{margin:0 0 24px}
+.dusk-case #product.walkthrough-preview > .walkthrough-video-title{max-width:none;margin:0 0 12px}
+.dusk-case #product.walkthrough-preview > .walkthrough-video-intro{width:100%;max-width:none;text-wrap:wrap;margin:0 0 36px}
+.dusk-case #product.walkthrough-preview .walkthrough-item{margin:0 0 56px}
+.dusk-case #product.walkthrough-preview .walkthrough-video-row{position:relative;margin:0;grid-template-columns:minmax(240px,1fr) minmax(0,1.8fr);gap:36px;padding:40px;align-items:center}
+.dusk-case #product.walkthrough-preview .walkthrough-card-number{position:absolute;left:40px;top:32px;font-size:12px;line-height:1.5;letter-spacing:.08em;font-weight:500;color:#82719d}
+.dusk-case #product.walkthrough-preview .walkthrough-video-copy{padding-top:30px}
+.dusk-case #product.walkthrough-preview .walkthrough-copy-label{font-size:11px;font-weight:600;line-height:1.5;letter-spacing:.12em;text-transform:uppercase;color:#82719d;margin:0 0 10px}
+.dusk-case #product.walkthrough-preview .walkthrough-video-copy p{font-size:16px;line-height:1.6;font-weight:400;font-style:normal;max-width:none;margin:0;color:#62616b;text-wrap:wrap}
+.dusk-case #product.walkthrough-preview .walkthrough-problem-group{margin:0 0 30px}
+.dusk-case #product.walkthrough-preview .walkthrough-video-copy h3{font-size:24px;line-height:1.3;font-weight:600;max-width:none;margin:0;color:#302a3a;text-wrap:wrap}
+.dusk-case #product p.walkthrough-description{box-sizing:border-box;display:block;width:100%;max-width:none;font-size:16px;line-height:1.65;color:#626a75;margin:16px 0 0;padding:0;text-wrap:wrap}
+@media(max-width:900px){.dusk-case #product.walkthrough-preview .walkthrough-video-row{grid-template-columns:1fr;gap:28px;padding:28px}.dusk-case #product.walkthrough-preview .walkthrough-card-number{left:28px;top:24px}.dusk-case #product.walkthrough-preview .walkthrough-video-copy{padding-top:32px}.dusk-case #product.walkthrough-preview .walkthrough-item{margin-bottom:40px}}
+@media(max-width:600px){.dusk-case #product.walkthrough-preview .walkthrough-video-row{padding:24px 20px}.dusk-case #product.walkthrough-preview .walkthrough-card-number{left:20px;top:20px}.dusk-case #product.walkthrough-preview .walkthrough-video-copy h3{font-size:22px}}
+
+/* Problem / solution distinction, retaining the established type scale. */
+.dusk-case #product.walkthrough-preview .walkthrough-problem-group{margin-bottom:28px}
+.dusk-case #product.walkthrough-preview .walkthrough-problem-group .walkthrough-copy-label{color:#77727f}
+.dusk-case #product.walkthrough-preview .walkthrough-problem-group p{color:#696572}
+.dusk-case #product.walkthrough-preview .walkthrough-solution-group{border-left:2px solid #a28bc5;padding:0 0 0 16px}
+.dusk-case #product.walkthrough-preview .walkthrough-solution-group .walkthrough-copy-label{display:inline-block;color:#745599;background:#e5dcf0;border-radius:5px;padding:4px 8px;margin:0 0 12px;letter-spacing:.08em}
+.dusk-case #product.walkthrough-preview .walkthrough-solution-group h3{color:#302a3a}
+
+/* Design challenge: concise paired statements beside the confirmed figures. */
+.dusk-case #decisions.design-challenges > h2.eyebrow{font-size:11px;line-height:1.5;font-weight:500;letter-spacing:1.5px;text-transform:uppercase;color:#60758c;max-width:none;margin:0}
+.dusk-case #decisions.design-challenges .design-decisions{display:grid;gap:56px;margin-top:32px}
+.dusk-case #decisions .design-challenge{display:grid;grid-template-columns:minmax(230px,.9fr) minmax(0,2fr);gap:36px;align-items:center;max-width:none;width:100%;margin:0;padding:0}
+.dusk-case #decisions .design-challenge+.design-challenge{border-top:1px solid #e9e5ed;padding-top:40px}
+.dusk-case #decisions .challenge-text{min-width:0}
+.dusk-case #decisions .challenge-number{font-size:12px;line-height:1.5;font-weight:500;letter-spacing:.08em;color:#82719d;margin:0 0 24px}
+.dusk-case #decisions .challenge-label{font-size:11px;line-height:1.5;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#77727f;margin-bottom:8px}
+.dusk-case #decisions .solution-pair .challenge-label{color:#745599}
+.dusk-case #decisions .challenge-text p{font-size:16px;font-weight:400;line-height:1.65;color:#62616b;margin:0;max-width:none;text-wrap:wrap}
+.dusk-case #decisions .challenge-text strong{font-weight:600;color:#302a3a}
+.dusk-case #decisions .challenge-pair{margin-bottom:24px}
+.dusk-case #decisions .decision-figure{width:100%;min-width:0;margin:0;padding:0;background:transparent;border:0;box-shadow:none}
+.dusk-case #decisions .decision-figure img{display:block;width:100%;height:auto;object-fit:contain}
+@media(max-width:850px){.dusk-case #decisions .design-challenge{grid-template-columns:1fr;gap:24px}.dusk-case #decisions.design-challenges .design-decisions{gap:40px}.dusk-case #decisions .design-challenge+.design-challenge{padding-top:32px}}
+
+.dusk-case #decisions .decision-highlight-pair{display:grid;gap:20px}
+.dusk-case #decisions .decision-highlight-pair img{border-radius:12px;box-shadow:0 6px 22px #3528410a}
+
+/* Match the restrained challenge typography: body text with selective emphasis. */
+.dusk-case #product.walkthrough-preview .walkthrough-copy-label{font-size:11px;line-height:1.5;letter-spacing:.04em;font-weight:600;margin:0 0 8px}
+.dusk-case #product.walkthrough-preview .walkthrough-problem-group .walkthrough-copy-label{color:#88818e}
+.dusk-case #product.walkthrough-preview .walkthrough-solution-group{border:0;padding:0}
+.dusk-case #product.walkthrough-preview .walkthrough-solution-group .walkthrough-copy-label{display:block;background:none;border-radius:0;padding:0;margin:0 0 8px;color:#7453c7;letter-spacing:.04em}
+.dusk-case #product.walkthrough-preview .walkthrough-problem-group p,
+.dusk-case #product.walkthrough-preview .walkthrough-solution-group h3{font-size:16px;line-height:1.65;font-weight:400;font-style:normal;letter-spacing:0;color:#62616b;margin:0;max-width:none;text-wrap:wrap}
+.dusk-case #product.walkthrough-preview .walkthrough-video-copy strong{font-weight:600;color:#302a3a}
+.dusk-case #product.walkthrough-preview .walkthrough-problem-group{margin-bottom:32px}
+
+@media(max-width:900px){.walkthrough-editorial-break{display:none}}
+
+/* Section label replaces the redundant overview; generous space before the first card. */
+.dusk-case #product.walkthrough-preview > h2.walkthrough-chapter{font-size:11px;line-height:1.5;font-weight:500;letter-spacing:1.5px;text-transform:uppercase;color:#60758c;max-width:none;margin:0 0 32px}
+
+.dusk-case #product.walkthrough-preview > h2.walkthrough-chapter{margin-bottom:16px}
+.dusk-case #product.walkthrough-preview > p.walkthrough-context{font-size:16px;line-height:1.65;font-weight:400;color:#626a75;max-width:none;margin:0 0 32px;text-wrap:wrap}
+
+
+
+/* Match the visual text edge of card 03, without changing line-height or grid. */
+.dusk-case #product.walkthrough-preview #walkthrough-02 .walkthrough-problem-group p,
+.dusk-case #product.walkthrough-preview #walkthrough-02 .walkthrough-solution-group h3,
+.dusk-case #product.walkthrough-preview #walkthrough-03 .walkthrough-problem-group p,
+.dusk-case #product.walkthrough-preview #walkthrough-03 .walkthrough-solution-group h3{max-width:288px}
+.walkthrough-phrase{white-space:nowrap}
+</style><link rel="stylesheet" href="assets/dusk-design-challenge-zoom.css?v=matched-focus-v10" /><link rel="stylesheet" href="assets/dusk-challenge-confirm-interactive.css?v=balanced-windows-v8" /></head
   ><body
     ><header
       ><nav class="nav" aria-label="Main navigation"
@@ -41,14 +119,13 @@
             </div>
           </div>
         </div>
-        <dl class="dusk-project-meta">
-            <div><dt>Role</dt><dd>Product design · Frontend development · LLM integration</dd></div>
-            <div><dt>Timeline</dt><dd>Functional prototype: 2–3 days · UI design: ~2 weeks</dd></div>
-            <div><dt>Status</dt><dd>Functional prototype · UI implementation in progress</dd></div>
-            <div><dt>Platform</dt><dd>Web app <span class="platform-link-separator">·</span> <a class="platform-project-link" href="https://github.com/zoeyxiong12/dusk-prototype" target="_blank" rel="noopener noreferrer">View code ↗</a></dd></div>
-            <div><dt>Tech stack</dt><dd>Next.js · TypeScript · Groq API</dd></div>
-            <div><dt>AI focus</dt><dd>Structured output prompting · Llama 3.3 70B</dd></div>
-          </dl><section class="dusk-intro-result" aria-labelledby="intro-result-title">
+        <dl class="dusk-project-meta" id="project-summary">
+          <div><dt>Role</dt><dd>Product design &amp; development</dd></div>
+          <div><dt>Timeline</dt><dd>Jul 2026 — Present</dd></div>
+          <div><dt>Tech stack</dt><dd>Next.js · TypeScript · Groq API</dd></div>
+          <div><dt>Platform</dt><dd>Web app · <a class="platform-project-link" href="https://github.com/zoeyxiong12/dusk-prototype" target="_blank" rel="noopener noreferrer">View code ↗</a></dd></div>
+        </dl>
+        <section class="dusk-intro-result" aria-labelledby="intro-result-title">
           <h2 class="dusk-result-label" id="intro-result-title">Result</h2>
           <div class="dusk-result-layout">
             <div class="dusk-result-metric"><h3><strong>77%</strong> less report preparation time</h3><p class="dusk-result-time">From ~30 to ~7 minutes.</p></div>
@@ -59,7 +136,7 @@
         ><aside class="toc" aria-label="Project contents"
           ><a class="case-home-link" href="index.html#work">← Back to work</a><div class="eyebrow">Contents</div><a href="#overview">01 Overview</a
           ><a href="#journey">02 User journey</a><a href="#research">03 Research</a
-          ><a href="#product">04 Product walkthrough</a><a href="#decisions">05 Design decisions</a
+          ><a href="#product">04 Product walkthrough</a><a href="#decisions">05 Design challenge</a
           ><a href="#testing">06 Testing & next steps</a
           ><a href="#build">07 How I built it</a><a href="#design-system">08 Design system</a></aside
         ><article
@@ -123,91 +200,52 @@ THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH RE
     <div class="research-interpretation"><h3>What this meant for Dusk</h3><p>Bruce’s answer echoed my own experience: recording work did not remove the effort of preparing a report. This reinforced my decision to let users reuse the entries they had already logged in Dusk to generate different reports.</p></div>
   </div>
 
-</section><section id="product" class="walkthrough-preview" aria-labelledby="walkthrough-heading">
-  <div class="eyebrow walkthrough-chapter">04 · Product walkthrough</div>
-  <h2 class="walkthrough-video-title" id="walkthrough-heading">From recorded work to a report you can share</h2>
-  <p class="walkthrough-video-intro">Record your work once. Review what AI understood. Reuse it for the report you need.</p>
-  <article class="walkthrough-video-row" id="walkthrough-01" aria-labelledby="walkthrough-title-01">
-    <div class="walkthrough-video-copy"><div class="walkthrough-video-step">01 · Capture</div><h3 id="walkthrough-title-01">Check how AI understood your work</h3><p>Review the project, work type and status suggested by AI. Correct an entry when needed, then confirm it.</p></div>
+</section><section id="product" class="walkthrough-preview" aria-labelledby="walkthrough-chapter">
+  <h2 class="eyebrow walkthrough-chapter" id="walkthrough-chapter">04 · Product walkthrough</h2>
+  <p class="walkthrough-context">I built a prototype focused on the main pain points I had when reporting on my work, and used it in my daily work to test whether it improved my reporting workflow and saved me time on reports.</p>
+<div class="walkthrough-item"><article class="walkthrough-video-row" id="walkthrough-02" aria-labelledby="walkthrough-title-02"><span class="walkthrough-card-number">01</span>
+    <div class="walkthrough-video-copy"><div class="walkthrough-problem-group"><div class="walkthrough-copy-label">Problem</div><p><em>Different reports meant summarising the same work again.</em></p></div><div class="walkthrough-solution-group"><div class="walkthrough-copy-label">Solution</div><h3 id="walkthrough-title-02">Store your work log and reuse it to <span class="walkthrough-phrase">generate reports</span></h3></div></div>
     <div class="walkthrough-player" data-video-player>
-      <div class="walkthrough-video-frame"><video muted loop playsinline controls preload="metadata" poster="assets/dusk/walkthrough-final/capture-playing-colour.png?v=playing-colour-20261212" aria-label="Capture product walkthrough"><source src="assets/dusk/walkthrough-final/capture-user-1942.webm?v=20261212-user-capture-v2" type="video/webm"><source src="assets/dusk/walkthrough-final/capture-user-1942.mp4?v=20261212-user-capture-v2" type="video/mp4"></video></div>
-      <div class="walkthrough-video-controls" aria-label="Capture video controls" hidden><button type="button" data-video-play aria-label="Play Capture walkthrough"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 10 7-10 7Z"/></svg></button><span class="walkthrough-video-time" data-video-time>0:00</span><input data-video-seek type="range" min="0" max="100" step="any" value="0" aria-label="Seek Capture walkthrough"><button type="button" data-video-replay aria-label="Replay Capture walkthrough"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1.5 7M4 4v6h6"/></svg></button></div>
-    </div>
-  </article>
-  <article class="walkthrough-video-row" id="walkthrough-02" aria-labelledby="walkthrough-title-02">
-    <div class="walkthrough-video-copy"><div class="walkthrough-video-step">02 · Report</div><h3 id="walkthrough-title-02">Reuse the same entries for different reports</h3><p>Choose a report type, date range and confirmed entries. Copy the result or continue editing it in email.</p></div>
-    <div class="walkthrough-player" data-video-player>
-      <div class="walkthrough-video-frame"><video muted loop playsinline controls preload="metadata" poster="assets/dusk/walkthrough-final/report-playing-colour.png?v=playing-colour-20261212" aria-label="Report product walkthrough"><source src="assets/dusk/walkthrough-study/report-user-1807-short.mp4?v=ending-v2" type="video/mp4"></video></div>
-      <div class="walkthrough-video-controls" aria-label="Report video controls" hidden><button type="button" data-video-play aria-label="Play Report walkthrough"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 10 7-10 7Z"/></svg></button><span class="walkthrough-video-time" data-video-time>0:00</span><input data-video-seek type="range" min="0" max="100" step="any" value="0" aria-label="Seek Report walkthrough"><button type="button" data-video-replay aria-label="Replay Report walkthrough"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1.5 7M4 4v6h6"/></svg></button></div>
-    </div>
-  </article>
-  <article class="walkthrough-video-row" id="walkthrough-03" aria-labelledby="walkthrough-title-03">
-    <div class="walkthrough-video-copy"><div class="walkthrough-video-step">03 · Records</div><h3 id="walkthrough-title-03">Find and correct past work</h3><p>Search and filter your history, open the original note, and correct or confirm an entry.</p></div>
-    <div class="walkthrough-player" data-video-player>
-      <div class="walkthrough-video-frame"><video muted loop playsinline controls preload="metadata" poster="assets/dusk/walkthrough-final/records-playing-colour.png?v=playing-colour-20261212" aria-label="Records product walkthrough"><source src="assets/dusk/walkthrough-final/records.mp4" type="video/mp4"></video></div>
-      <div class="walkthrough-video-controls" aria-label="Records video controls" hidden><button type="button" data-video-play aria-label="Play Records walkthrough"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 10 7-10 7Z"/></svg></button><span class="walkthrough-video-time" data-video-time>0:00</span><input data-video-seek type="range" min="0" max="100" step="any" value="0" aria-label="Seek Records walkthrough"><button type="button" data-video-replay aria-label="Replay Records walkthrough"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1.5 7M4 4v6h6"/></svg></button></div>
-    </div>
-  </article>
-  <article class="walkthrough-video-row" id="walkthrough-04" aria-labelledby="walkthrough-title-04">
-    <div class="walkthrough-video-copy"><div class="walkthrough-video-step">04 · Calendar</div><h3 id="walkthrough-title-04">See when the work happened</h3><p>Switch between month and week, then open a logged input to see the note and its entries together.</p></div>
-    <div class="walkthrough-player" data-video-player>
-      <div class="walkthrough-video-frame"><video muted loop playsinline controls preload="metadata" poster="assets/dusk/walkthrough-final/calendar-playing-colour.png?v=playing-colour-20261212" aria-label="Calendar product walkthrough"><source src="assets/dusk/walkthrough-final/calendar.mp4" type="video/mp4"></video></div>
-      <div class="walkthrough-video-controls" aria-label="Calendar video controls" hidden><button type="button" data-video-play aria-label="Play Calendar walkthrough"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 10 7-10 7Z"/></svg></button><span class="walkthrough-video-time" data-video-time>0:00</span><input data-video-seek type="range" min="0" max="100" step="any" value="0" aria-label="Seek Calendar walkthrough"><button type="button" data-video-replay aria-label="Replay Calendar walkthrough"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1.5 7M4 4v6h6"/></svg></button></div>
-    </div>
-  </article>
+      <div class="walkthrough-video-frame"><video muted loop playsinline preload="metadata" poster="assets/dusk/walkthrough-final/report-playing-colour.png?v=playing-colour-20261212" aria-label="Report product walkthrough"><source src="assets/dusk/walkthrough-study/report-user-1807-short.mp4?v=ending-v2" type="video/mp4"></video></div>
 
-  <div class="mascot-motion-section" id="mascot-motion">
-    <h3 class="walkthrough-part-title"><span>05</span>Mascot states and feedback</h3>
+    </div>
+  </article></div>
+<div class="walkthrough-item"><article class="walkthrough-video-row" id="walkthrough-03" aria-labelledby="walkthrough-title-03"><span class="walkthrough-card-number">02</span>
+    <div class="walkthrough-video-copy"><div class="walkthrough-problem-group"><div class="walkthrough-copy-label">Problem</div><p><em>Past entries were hard to find when preparing a report.</em></p></div><div class="walkthrough-solution-group"><div class="walkthrough-copy-label">Solution</div><h3 id="walkthrough-title-03">Keep every entry in a searchable <span class="walkthrough-phrase">work history</span></h3></div></div>
+    <div class="walkthrough-player" data-video-player>
+      <div class="walkthrough-video-frame"><video muted loop playsinline preload="metadata" poster="assets/dusk/walkthrough-unified-review/records.png?v=sidebar-v6" aria-label="Records product walkthrough"><source src="assets/dusk/walkthrough-unified-review/records.mp4?v=sidebar-v6" type="video/mp4"></video></div>
+
+    </div>
+  </article></div>
+<div class="walkthrough-item"><article class="walkthrough-video-row" id="walkthrough-04" aria-labelledby="walkthrough-title-04"><span class="walkthrough-card-number">03</span>
+    <div class="walkthrough-video-copy"><div class="walkthrough-problem-group"><div class="walkthrough-copy-label">Problem</div><p><em>A long list of entries was hard to review.</em></p></div><div class="walkthrough-solution-group"><div class="walkthrough-copy-label">Solution</div><h3 id="walkthrough-title-04">Review logged entries in a calendar</h3></div></div>
+    <div class="walkthrough-player" data-video-player>
+      <div class="walkthrough-video-frame"><video muted loop playsinline preload="metadata" poster="assets/dusk/walkthrough-unified-review/calendar.png?v=sidebar-v6" aria-label="Calendar product walkthrough"><source src="assets/dusk/walkthrough-unified-review/calendar.mp4?v=sidebar-v6" type="video/mp4"></video></div>
+
+    </div>
+  </article></div>
+
+<div class="mascot-motion-section" id="mascot-motion">
+    <h3 class="walkthrough-part-title">Mascot states and feedback</h3>
     <p>I added a mascot to make logging work feel a little more interactive. Its expressions and movements also give users quick feedback on what is happening, from typing a note to waiting for AI or reviewing new entries.</p>
     <dusk-mascot-states aria-label="Six animated Dusk mascot states"></dusk-mascot-states>
   </div>
 
 </section
           >
-<section id="decisions">
-  <div class="eyebrow">05 · Design decisions</div>
-  <div class="design-decisions">
-    <div class="design-decision">
-      <h3><span class="decision-number">01</span>Set up projects and work types once</h3>
-      <div class="decision-body">
-        <div class="decision-copy">
-          <div><h4>What I tried first</h4><p>I first let users write freely and left the AI to work out the project, work type and status. When a note didn’t mention the work type, AI sometimes guessed wrong. Longer notes were harder to categorise correctly.</p></div>
-          <div class="decision-outcome"><h4>What I changed</h4><p>I added a one-time setup where users list their projects and work types. The AI matches new notes against these lists.</p></div>
-        </div>
-        <figure class="decision-figure decision-product-image"><img src="assets/dusk-decision-work-type-user-v3-contrast.svg?v=5" width="1100" height="568" alt="The same work note classified without a work type list and with a predefined list: AI names the type Dialogue data in the first example and selects Data config in the second. Illustrative example." /></figure>
-      </div>
-    </div>
-    <div class="design-decision">
-      <h3><span class="decision-number">02</span>Separate report purpose from date range</h3>
-      <div class="decision-body">
-        <div class="decision-copy">
-          <div><h4>What I tried first</h4><p>My first version had daily, weekly and monthly reports. Looking back at eight months of my work logs, I saw they used the same entries. The difference was who would read them and how much detail they needed.</p></div>
-          <div class="decision-outcome"><h4>What I changed</h4><p>Users choose the report type and time range separately, so they can use the same work entries for different reports.</p></div>
-        </div>
-        <figure class="decision-figure decision-product-image"><img src="assets/dusk-decision-report-user-v3-contrast.svg?v=5" width="1100" height="568" alt="Before: daily, weekly and monthly report views. After: report type and time range are selected separately." /></figure>
-      </div>
-    </div>
-    <div class="design-decision">
-      <h3><span class="decision-number">03</span>Review AI-generated entries before saving</h3>
-      <div class="decision-body">
-        <div class="decision-copy">
-          <div><h4>What I tried first</h4><p>I first saved AI-generated entries straight to the work log. When I used it myself, the AI sometimes picked the wrong project or work type, and those mistakes carried into later reports.</p></div>
-          <div class="decision-outcome"><h4>What I changed</h4><p>I added a review step before saving. Users can change the project, work type or status, then confirm the entry.</p></div>
-        </div>
-        <figure class="decision-figure decision-product-image"><img src="assets/dusk-decision-review-confirm-v2.svg?v=2" width="1100" height="568" alt="Automatic saving compared with review before saving: the user changes the work type from Meeting to Research, then confirms the entry. Illustrative example." /></figure>
-      </div>
-    </div>
-  </div>
-</section
-          ><section id="testing">
+<section id="decisions" class="design-challenges" aria-labelledby="design-challenge-heading"><h2 class="eyebrow" id="design-challenge-heading">05 · Design challenge</h2><div class="design-decisions">
+<article class="design-challenge" aria-label="Design challenge 1"><div class="challenge-text"><div class="challenge-number">01</div><div class="challenge-pair"><div class="challenge-label">Challenge</div><p><strong>Free-form notes</strong> were hard for the AI to sort correctly.</p></div><div class="solution-pair"><div class="challenge-label">Solution</div><p>Users <strong>customise</strong> their own projects and work types.</p></div></div><figure class="decision-figure decision-zoom" data-focus="300,320,660,455" style="--focus-aspect:660/455;--focus-max-width:551.2px"><img src="assets/dusk/design-challenge-zoom/01-setup-B.svg?v=project-b-glow-v10" width="1400" height="970" alt="Project name and custom work types highlighted in the Edit project dialog." loading="lazy" decoding="async" /></figure></article>
+<article class="design-challenge" aria-label="Design challenge 2"><div class="challenge-text"><div class="challenge-number">02</div><div class="challenge-pair"><div class="challenge-label">Challenge</div><p><strong>One report structure</strong> had to cover most reports written at work.</p></div><div class="solution-pair"><div class="challenge-label">Solution</div><p>Reports are split by <strong>purpose</strong> and <strong>date range</strong>.</p></div></div><figure class="decision-figure decision-zoom" data-focus="236,270,798,454" style="--focus-aspect:798/454;--focus-max-width:667.9px"><img src="assets/dusk/design-challenge-zoom/02-report-clean.svg" width="1400" height="970" alt="Report purpose and source date range highlighted as separate choices." loading="lazy" decoding="async" /></figure></article>
+<article class="design-challenge" aria-label="Design challenge 3"><div class="challenge-text"><div class="challenge-number">03</div><div class="challenge-pair"><div class="challenge-label">Challenge</div><p><strong>AI-organised entries</strong> were sometimes filed wrong.</p></div><div class="solution-pair"><div class="challenge-label">Solution</div><p>A <strong>confirm step</strong> catches mistakes before they reach a report.</p></div></div><div class="challenge-interactive-module"><figure class="decision-figure decision-zoom" data-interactive="confirm" role="img" aria-label="The Capture interface focuses on the entry editor, briefly highlights it, and holds for reading." style="--focus-aspect:918/645;--focus-max-width:540.8px"><iframe src="prototypes/dusk-challenge-confirm-interactive.html?v=balanced-windows-v8" title="Focused view of the entry editor" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></figure></div></article>
+</div></section><section id="testing">
 <div class="eyebrow">06 · Testing &amp; next steps</div>
 <h2>What I learned from the screen feedback</h2>
 <p>I asked the 12 survey participants for feedback on an earlier version of Dusk to check how they understood the design and whether my design decisions made sense to them. They viewed static screens without any explanation of how the product worked.</p>
 
 <p class="testing-method">August 2026 · 12 participants <a href="https://docs.google.com/spreadsheets/d/19qDLcxwijTZJ2LG-hYFs9ykZ-EuWKFFAKaCpBLzF4Wc/edit?gid=1896059191#gid=1896059191" target="_blank" rel="noopener noreferrer"><span>View questionnaire and responses</span> <span class="survey-link-arrow" aria-hidden="true">↗</span></a></p>
-<div class="testing-findings"><div class="testing-finding"><div class="testing-finding-heading"><span class="testing-number">01</span><h3>Half chose the summary for looking back six months later</h3></div><p class="testing-task">I hid the report names to test whether the content alone helped people choose a suitable format for each situation. Tracker showed the full work log, Standup covered yesterday’s work and today’s plan, and Manager summarised recent work.</p><div class="testing-columns"><div class="testing-evidence"><h4>Report choices by situation · 12 participants</h4><table class="testing-choice-summary testing-full-results"><caption class="sr-only">Report choices from 12 participants. Highest counts are highlighted for each situation.</caption><thead><tr><th scope="col">Situation</th><th scope="col">Tracker</th><th scope="col">Standup</th><th scope="col">Manager</th></tr></thead><tbody><tr><th scope="row">Daily team stand-up</th><td>2</td><td class="is-top-choice">10</td><td>0</td></tr><tr><th scope="row">Weekly manager 1:1</th><td>3</td><td>3</td><td class="is-top-choice">6</td></tr><tr><th scope="row">Reference six months later</th><td>4</td><td>2</td><td class="is-top-choice">6</td></tr></tbody></table></div><div class="testing-next"><h4><span class="testing-change">What I changed</span></h4><p>Participants’ choices showed how their reporting needs differed. I moved the full work log into Records and revised the other two formats: Daily standup for short, focused team updates, and Progress update for summarising work over any chosen period. This made reports useful in more situations.</p></div></div></div>
+<div class="testing-findings"><div class="testing-finding"><div class="testing-finding-heading"><span class="testing-number">01</span><h3>Half chose the summary for looking back six months later</h3></div><p class="testing-task">I hid the report names to test whether the content alone helped people choose a suitable format for each situation. Tracker showed the full work log, Standup covered yesterday’s work and today’s plan, and Manager summarised recent work.</p><div class="testing-columns"><div class="testing-evidence"><h4>Report choices by situation · 12 participants</h4><table class="testing-choice-summary testing-full-results"><caption class="sr-only">Report choices from 12 participants. Highest counts are highlighted for each situation.</caption><thead><tr><th scope="col">Situation</th><th scope="col">Tracker</th><th scope="col">Standup</th><th scope="col">Manager</th></tr></thead><tbody><tr><th scope="row">Daily team stand-up</th><td>2</td><td class="is-top-choice">10</td><td>0</td></tr><tr><th scope="row">Weekly manager 1:1</th><td>3</td><td>3</td><td class="is-top-choice">6</td></tr><tr><th scope="row">Reference six months later</th><td>4</td><td>2</td><td class="is-top-choice">6</td></tr></tbody></table></div><div class="testing-next"><h4><span class="testing-change">What I changed</span></h4><p>Participants’ choices showed how their reporting needs differed. I moved the full work log into Records and revised the other two formats: Quick sync for short, focused team updates, and Progress update for summarising work over any chosen period. This made reports useful in more situations.</p></div></div></div>
 <div class="testing-finding"><div class="testing-finding-heading"><span class="testing-number">02</span><h3>Only 2 of 12 fully understood the first-time setup screen</h3></div><p class="testing-task">On first use, Dusk asks for two lists: the projects you work on and the types of work you do. It uses these lists to categorise the work notes you enter later. I showed participants this screen without any explanation.</p><div class="testing-columns"><div class="testing-evidence"><div class="testing-chart"><p class="testing-question">What did they think this screen was for?</p><dl><div class="testing-chart-row"><dt>Fully understood the intended purpose</dt><dd><span class="testing-bar-track" style="width:18%"><span class="testing-bar "></span></span><span class="testing-count">2</span></dd></div><div class="testing-chart-row"><dt>Partly understood the intended purpose</dt><dd><span class="testing-bar-track" style="width:36%"><span class="testing-bar "></span></span><span class="testing-count">4</span></dd></div><div class="testing-chart-row"><dt>Thought it was for logging or planning work</dt><dd><span class="testing-bar-track" style="width:54%"><span class="testing-bar is-primary"></span></span><span class="testing-count">6</span></dd></div></dl></div><div class="testing-chart"><p class="testing-question">Did they list projects and work types separately?</p><dl><div class="testing-chart-row"><dt>Listed projects and work types separately</dt><dd><span class="testing-bar-track" style="width:27%"><span class="testing-bar "></span></span><span class="testing-count">3</span></dd></div><div class="testing-chart-row"><dt>Repeated, mixed up or skipped a list</dt><dd><span class="testing-bar-track" style="width:81%"><span class="testing-bar is-primary"></span></span><span class="testing-count">9</span></dd></div></dl></div></div><div class="testing-next"><h4>What I’ll do next</h4><p>I’ll design an onboarding flow that explains why Dusk needs separate project and work type lists, with an example of each before users begin setup. I’ll then test whether users understand the difference and can complete both lists.</p></div></div></div>
-<div class="testing-finding"><div class="testing-finding-heading"><span class="testing-number">03</span><h3>Everyone would keep the confirmation step, but half expected large batches to feel tedious</h3></div><p class="testing-task">Users check AI-generated entries before saving them. I asked participants whether they would keep this step.</p><div class="testing-columns"><div class="testing-evidence"><div class="testing-chart"><p class="testing-question">Would they keep the confirmation step?</p><dl><div class="testing-chart-row"><dt>Keep it, it’s necessary</dt><dd><span class="testing-bar-track" style="width:54%"><span class="testing-bar is-primary"></span></span><span class="testing-count">6</span></dd></div><div class="testing-chart-row"><dt>Keep it, but large batches feel tedious</dt><dd><span class="testing-bar-track" style="width:54%"><span class="testing-bar is-primary"></span></span><span class="testing-count">6</span></dd></div><div class="testing-chart-row"><dt>Remove it</dt><dd><span class="testing-bar-track" style="width:0%"><span class="testing-bar "></span></span><span class="testing-count">0</span></dd></div></dl></div></div><div class="testing-next"><h4>What I’ll do next</h4><p>I’ll design a way to confirm several entries at once while keeping individual entries easy to check and edit. I’ll then test whether it saves time without making errors harder to catch.</p></div></div></div>
+<div class="testing-finding"><div class="testing-finding-heading"><span class="testing-number">03</span><h3>Everyone would keep the confirmation step, but half expected large batches to feel tedious</h3></div><p class="testing-task">Users check AI-generated entries before saving them. I asked participants whether they would keep this step.</p><div class="testing-columns"><div class="testing-evidence"><div class="testing-chart"><p class="testing-question">Would they keep the confirmation step?</p><dl><div class="testing-chart-row"><dt>Keep it, it’s necessary</dt><dd><span class="testing-bar-track" style="width:54%"><span class="testing-bar is-primary"></span></span><span class="testing-count">6</span></dd></div><div class="testing-chart-row"><dt>Keep it, but large batches feel tedious</dt><dd><span class="testing-bar-track" style="width:54%"><span class="testing-bar is-primary"></span></span><span class="testing-count">6</span></dd></div><div class="testing-chart-row"><dt>Remove it</dt><dd><span class="testing-bar-track" style="width:0%"><span class="testing-bar "></span></span><span class="testing-count">0</span></dd></div></dl></div></div><div class="testing-next"><h4><span class="testing-change">What I changed</span></h4><p>Third, I asked whether they would keep the confirmation step. Nobody wanted to remove it, but half said it would feel tedious with a lot of entries. So I added a way to confirm entries in batches, while each entry can still be checked and edited on its own.</p></div></div></div>
 </div>
 </section
           ><section id="build"><div class="eyebrow">07 · How I built it</div><h2>Designing for reliable AI output</h2><p>In early use, the model sometimes assigned work to the wrong project or work type. I designed constraints and checkpoints around these errors, then built them into a working prototype so I could test the experience myself. The five decisions below explain how I handled categorisation, review and report generation.</p><p class="build-repository-link"><a href="https://github.com/zoeyxiong12/dusk-prototype" target="_blank" rel="noopener noreferrer">View code ↗</a></p><figure class="build-flow"><img src="assets/dusk-build-flow-final.svg?v=3" width="1560" height="534" alt="Work notes are organised, reviewed, corrected if needed and confirmed before saving to Records. Users can then choose report type, time range and work entries, generate a report and copy it." loading="lazy"/></figure><div class="build-groups"><div class="build-group build-row"><div class="build-copy"><h3><span>01</span>Building context from my work log</h3><p>I used Claude to analyse 242 entries from eight months of my actual work, looking at how task names mapped to work types. I used this dataset to develop matching rules for the prompt. The model receives those rules as context.</p></div><div class="build-evidence"><pre><code><span class="code-comment">// Real work examples used to develop matching rules</span>
@@ -227,7 +265,7 @@ THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH RE
   <span class="code-key">&quot;status&quot;</span>: <span class="code-string">&quot;Done&quot;</span>
 }
 <span class="code-comment">// saved to Records only after the user confirms</span></code></pre></div></div><div class="build-group build-row"><div class="build-copy"><h3><span>04</span>Write reports only from confirmed work</h3><p>Users choose which confirmed entries feed the report. The instructions tell the model to keep recorded quantities and avoid claims the entries don’t support, so the summary stays grounded in the work log.</p></div><div class="build-evidence"><pre><code><span class="code-comment">// report instructions, excerpt</span>
-<span class="code-key">&quot;daily_standup&quot;</span>:   <span class="code-string">&quot;Yesterday’s work and today’s plan.&quot;</span>
+<span class="code-key">&quot;daily_standup&quot;</span>:   <span class="code-string">&quot;Last workday and today’s plan.&quot;</span>
 <span class="code-key">&quot;progress_update&quot;</span>: <span class="code-string">&quot;Summarise by project over the selected period.&quot;</span>
 <span class="code-key">&quot;all_reports&quot;</span>:     <span class="code-string">&quot;Keep recorded quantities. No unsupported claims.&quot;</span></code></pre></div></div><div class="build-group build-row"><div class="build-copy"><h3><span>05</span>Use a consistent structure for review</h3><p>I defined one set of fields so every entry can be reviewed and corrected in the same interface. Lower-temperature parsing reduces variation and code-fence cleanup fixes a formatting issue, but users still check the content.</p></div><div class="build-evidence"><pre><code><span class="code-comment">// lower variation for parsing</span>
 parse: <span class="code-keyword">0.3</span>   report: <span class="code-keyword">0.7</span>
@@ -256,4 +294,4 @@ parse: <span class="code-keyword">0.3</span>   report: <span class="code-keyword
         ></footer
       ></main
     ><script src="assets/dusk-mascot-states.js?v=8"></script><script src="structure.js?v=nav-inspiration-4"></script
-    ><script src="interactions.js?v=step2-ring-18"></script><script src="assets/arrow-links.js?v=2"></script><script src="assets/dusk-report-scroll.js?v=gallery-slide-motion-20261102"></script><script src="assets/dusk-walkthrough-player.js?v=20261212-user-capture-v2"></script></body></html>
+    ><script src="interactions.js?v=step2-ring-18"></script><script src="assets/arrow-links.js?v=2"></script><script src="assets/dusk-report-scroll.js?v=gallery-slide-motion-20261102"></script><script src="assets/dusk-walkthrough-passive.js?v=controls-free-v1"></script><script src="assets/dusk-walkthrough-element-settle.js?v=solution-reveal-v4"></script><script src="assets/dusk-design-challenge-zoom.js?v=matched-focus-v10"></script><script src="assets/dusk-challenge-confirm-interactive.js?v=balanced-windows-v8"></script></body></html>

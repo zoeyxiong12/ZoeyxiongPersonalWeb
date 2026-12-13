@@ -1,0 +1,19 @@
+/* Three independent figures. Scope all changes to Design challenge. */
+.dusk-case #decisions .design-decisions{gap:72px}
+.dusk-case #decisions .decision-zoom{
+  position:relative;overflow:hidden;aspect-ratio:var(--focus-aspect);
+  border-radius:20px;background:#f4f0fb;
+}
+.dusk-case #decisions .decision-zoom img{display:block;width:100%;height:auto;max-width:none}
+.dusk-case #decisions .decision-zoom.zoom-ready img{
+  position:absolute;inset:0 auto auto 0;width:1400px;height:970px;
+  transform-origin:0 0;max-width:none;
+}
+.dusk-case #decisions .decision-zoom.zoom-animating img{
+  transition:transform 1600ms cubic-bezier(.42,0,.22,1);
+}
+@media(max-width:600px){.dusk-case #decisions .decision-zoom{border-radius:14px}}
+@media(prefers-reduced-motion:reduce){.dusk-case #decisions .decision-zoom.zoom-animating img{transition:none}}
+
+/* Match the visual height of all three windows, keeping the taller date picker intact. */
+.dusk-case #decisions .decision-zoom{width:min(100%,var(--focus-max-width,100%));justify-self:center;margin-inline:auto}
