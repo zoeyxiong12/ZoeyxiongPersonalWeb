@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Dusk — One work log, many reports · Zoey Xiong</title>
+  <link rel="icon" href="assets/zoey-ribbon-favicon.png">
+  <link rel="stylesheet" href="dusk-v2.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="https://zoeyxiong12.github.io/ZoeyxiongPersonalWeb/">Zoey Xiong</a>
+  <nav aria-label="Portfolio">
+    <a href="https://zoeyxiong12.github.io/ZoeyxiongPersonalWeb/index.html#work">Work</a>
+    <a href="https://zoeyxiong12.github.io/ZoeyxiongPersonalWeb/about.html">About</a>
+    <a href="https://zoeyxiong12.github.io/ZoeyxiongPersonalWeb/inspiration.html">Inspiration</a>
+    <a href="assets/Zoey-Xiong-Product-Designer-CV.pdf">CV ↗</a>
+  </nav>
+</header>
+<main>
+  <div class="hero">
+    <div>
+      <span class="label">AI work reporting tool</span>
+      <h1>Dusk</h1>
+      <p>One work log for daily stand-ups, weekly updates and monthly reports.</p>
+    </div>
+    <video autoplay loop muted playsinline controls aria-label="Dusk demo from notes to report" poster="assets/dusk/dusk-capture-poster.jpg" src="assets/dusk/dusk-capture-loop.mp4"></video>
+  </div>
+  <dl class="meta">
+    <div><dt>My role</dt><dd>Product design &amp; development</dd></div>
+    <div><dt>Project</dt><dd>Independent web prototype</dd></div>
+    <div><dt>Timeline</dt><dd>Jul 2026 – present</dd></div>
+    <div><dt>Built with</dt><dd>Next.js · TypeScript · <a href="https://github.com/zoeyxiong12/dusk-prototype">Code ↗</a></dd></div>
+  </dl>
+  <div class="layout">
+    <aside><nav aria-label="Contents">
+      <a href="#overview">01　Overview</a>
+      <a href="#opportunity">02　The opportunity</a>
+      <a href="#strategy">03　Product strategy</a>
+      <a href="#experience">04　The experience</a>
+      <a href="#decisions">05　Design decisions</a>
+      <a href="#ai">06　Designing with AI</a>
+      <a href="#outcomes">07　Outcomes</a>
+    </nav></aside>
+    <article>
+      <!-- 01 -->
+      <section id="overview">
+        <h2><span>01</span> Overview</h2>
+        <div class="block">
+          <h3>I was reporting on the same work four times</h3>
+          <p>As a game systems designer, I might mention a character spec in a morning stand-up, include it in my daily report, then count it towards my weekly and monthly updates. Each time, I had to find the details again.</p>
+          <p>I designed and built Dusk so I could write a note once, check how AI had organised it and reuse it whenever I needed an update.</p>
+          <dl class="stats">
+            <div><dt>30 → 7 min</dt><dd>My estimated time to prepare a daily report</dd></div>
+            <div><dt>242 entries</dt><dd>Eight months of my work log informed the AI matching rules</dd></div>
+            <div><dt>12 people</dt><dd>Shared their habits and reviewed early screens</dd></div>
+          </dl>
+        </div>
+      </section>
+      <!-- 02 -->
+      <section id="opportunity">
+        <h2><span>02</span> The opportunity</h2>
+        <div class="block">
+          <h3>AI could write the report. I still had to gather the evidence.</h3>
+          <p>I kept a Notion log so I could answer questions like “How many specs did I write for this project last week?” I added fields for project, work type and week. For every update, I filtered the log and copied the relevant entries into an AI chat.</p>
+          <figure>
+            <a href="assets/notion-work-log-compact.svg"><img loading="lazy" src="assets/notion-work-log-compact.svg" alt="Twelve anonymised work records in Notion, grouped by project, work type and reporting period"></a>
+            <figcaption>My original work log, anonymised to protect company IP. Open the image to zoom in.</figcaption>
+          </figure>
+        </div>
+        <div class="block">
+          <h3>Would anyone want to keep another log?</h3>
+          <p>After building v0.2, I surveyed 12 people in my network. All of them reported on their work. Nine did so regularly. I wanted to know how they collected the information they needed.</p>
+          <figure>
+            <div class="bars">
+              <div>Used AI to write reports <b>10 of 12</b><i style="--n:10"></i></div>
+              <div>Consistently kept a work log <b>6 of 12</b><i style="--n:6"></i></div>
+            </div>
+            <figcaption>August 2026 · Self-reported habits · <a href="https://docs.google.com/spreadsheets/d/19qDLcxwijTZJ2LG-hYFs9ykZ-EuWKFFAKaCpBLzF4Wc/edit?gid=1896059191#gid=1896059191">Survey responses ↗</a></figcaption>
+          </figure>
+          <p>One respondent described summarising details already recorded in tickets and messages. That exposed a risk for Dusk. If keeping a separate log took too much effort, faster writing might save very little time overall.</p>
+        </div>
+      </section>
+      <!-- 03 -->
+      <section id="strategy">
+        <h2><span>03</span> Product strategy</h2>
+        <div class="block">
+          <h3>Start with people who reuse the same work most often</h3>
+          <p>I’d first test Dusk with people who work across projects and regularly update different teams. The more often they reuse an entry, the more likely they are to recover the time spent checking it.</p>
+          <figure>
+            <table>
+              <thead><tr><th>Task</th><th>My previous workflow</th><th>With Dusk</th></tr></thead>
+              <tbody>
+                <tr><th>Log work</th><td>Fill in each field in Notion</td><td>Write a short note and check the suggested fields</td></tr>
+                <tr><th>Prepare an update</th><td>Filter rows and paste them into a chat</td><td>Choose a purpose, date range and entries</td></tr>
+                <tr><th>Report again</th><td>Gather the source material again</td><td>Reuse the confirmed entries</td></tr>
+              </tbody>
+            </table>
+            <figcaption>The trade-off is an extra review step today for less preparation later.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <!-- 04 -->
+      <section id="experience">
+        <h2><span>04</span> The experience</h2>
+        <div class="block">
+          <h3>Turn one rough note into separate entries</h3>
+          <p>I can write about several tasks in one go. Dusk splits them up and suggests a project and work type for each. I can edit a suggestion before confirming the entry.</p>
+          <figure>
+            <video controls playsinline muted loop preload="none" poster="assets/dusk/dusk-entry-detail-poster.jpg" src="assets/dusk/dusk-entry-detail-loop.mp4" aria-label="Editing, confirming and selecting a work entry"></video>
+            <figcaption>Capture · Review the fields that will later determine where each task appears.</figcaption>
+          </figure>
+        </div>
+        <div class="block">
+          <h3>Use the same entry for a different audience</h3>
+          <p>A draft spec might be the only item I need for tomorrow’s stand-up. On Friday, I can include it alongside the week’s art reviews and QA work in a progress update.</p>
+          <figure>
+            <video controls playsinline muted loop preload="none" poster="assets/dusk/walkthrough-final/report-playing-colour.png" src="assets/dusk/walkthrough-study/report-user-1807-short.mp4" aria-label="Choosing source entries and generating a report"></video>
+            <figcaption>Report · Choose the entries that belong in this update, then generate a draft.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <!-- 05 -->
+      <section id="decisions">
+        <h2><span>05</span> Design decisions</h2>
+        <p>The same 12 respondents reviewed static screens from an earlier version without a walkthrough. Their answers showed me how they interpreted the interface. I still need to observe them using it.</p>
+        <div class="block">
+          <h3>Setup asked people to understand the system too soon</h3>
+          <p>Dusk needs two lists to classify notes. “2D Card Game” identifies the project. “Spec” describes the kind of work. Only 2 of 12 fully understood why the setup screen asked for both. Six thought they were logging or planning tasks.</p>
+          <figure>
+            <a class="crop" href="assets/dusk/design-challenge-zoom/01-setup-B.svg"><img loading="lazy" src="assets/dusk/design-challenge-zoom/01-setup-B.svg" alt="Current Edit project dialog showing the project name and its work types"></a>
+            <figcaption>Current project settings. The feedback concerned an earlier first-use screen.</figcaption>
+          </figure>
+          <h4>Next experiment</h4>
+          <p>I’d compare two starting points. One explains both lists with a worked example. The other lets people write a note first, then introduces the categories using their own words. Can they save a correctly classified entry without help?</p>
+        </div>
+        <div class="block">
+          <h3>I separated the purpose of a report from its date range</h3>
+          <p>I hid the names of three formats and asked people to choose by content. Ten chose Standup for a daily meeting. For a review six months later, six chose the Manager summary and only four chose the full Tracker log.</p>
+          <p>The original choices mixed a record, a meeting and a reader. I moved the full log to Records. For reports, people now choose Quick sync or Progress update, then select the time period separately.</p>
+          <figure>
+            <a class="crop" href="assets/dusk/design-challenge-zoom/02-report-clean.svg"><img loading="lazy" src="assets/dusk/design-challenge-zoom/02-report-clean.svg" alt="Report purpose and source dates shown as independent controls"></a>
+            <figcaption>A progress update can cover last week, last month or a custom period.</figcaption>
+          </figure>
+        </div>
+        <div class="block">
+          <h3>I kept the review step and added batch confirmation</h3>
+          <p>When AI put a task under the wrong project, the mistake could follow it into several reports. All 12 respondents wanted to keep confirmation. Six expected it to feel tedious with a large batch.</p>
+          <figure>
+            <div class="pair">
+              <div><h4>Earlier flow</h4><p>Check and confirm each entry individually.</p></div>
+              <div><h4>Revised flow</h4><p>Correct individual entries, then confirm the batch together.</p></div>
+            </div>
+            <figcaption>The remaining risk is that a faster review could make mistakes easier to miss.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <!-- 06 -->
+      <section id="ai">
+        <h2><span>06</span> Designing with AI</h2>
+        <div class="block">
+          <h3>A working prototype exposed errors a mockup couldn’t</h3>
+          <p>To see how the model handled my shorthand, I built the flow in Next.js and TypeScript using the Groq API. In daily use I saw it assign work to the wrong project or category.</p>
+          <p>I used Claude to analyse how I’d labelled 242 entries over eight months. I turned recurring patterns into matching rules for the prompt. Each request also includes the user’s own projects and work types.</p>
+          <figure>
+            <div class="example">
+              <h4>Example note</h4>
+              <p>“2D Card Game: finished the Jörmungandr character spec draft”</p>
+              <dl class="fields"><div><dt>Project</dt><dd>2D Card Game</dd></div><div><dt>Work type</dt><dd>Spec</dd></div><div><dt>Status</dt><dd>Done</dd></div></dl>
+            </div>
+            <figcaption>Example from the prototype. Unmatched work is marked Uncategorised for review.</figcaption>
+          </figure>
+        </div>
+        <div class="block">
+          <h3>Only confirmed work can feed a report</h3>
+          <p>The user chooses which confirmed entries to include. I instructed the model to preserve recorded quantities and avoid unsupported claims. I’d still check the draft against its source entries before sharing it.</p>
+          <a class="source" href="https://github.com/zoeyxiong12/dusk-prototype">Explore the prototype code ↗</a>
+        </div>
+      </section>
+      <!-- 07 -->
+      <section id="outcomes">
+        <h2><span>07</span> Outcomes &amp; next steps</h2>
+        <div class="block">
+          <h3>My daily report took about seven minutes</h3>
+          <p>I estimate that preparing my daily report went from around 30 minutes to seven. That’s one person’s experience. I haven’t measured the total time spent maintaining the log and preparing reports over a week.</p>
+        </div>
+        <div class="block">
+          <h3>Does Dusk save time over a whole week?</h3>
+          <p>I’d compare a week using each participant’s usual tools with a week using Dusk for similar reporting tasks. I’d count time spent logging, correcting and preparing reports, then check the drafts for missed or misattributed work.</p>
+          <h4>What would change my mind</h4>
+          <p>If people rarely reuse entries or spend the savings on maintaining a second log, I’d prioritise importing existing work from tickets and messages before adding more report formats.</p>
+        </div>
+      </section>
+    </article>
+  </div>
+</main>
+<footer><a href="https://zoeyxiong12.github.io/ZoeyxiongPersonalWeb/index.html#work">← Selected work</a><a href="#overview">Back to overview ↑</a></footer>
+<script>
+  const links = [...document.querySelectorAll('aside a')];
+  function updateContents() {
+    const current = links.filter(a => document.querySelector(a.hash).getBoundingClientRect().top <= 120).pop() || links[0];
+    links.forEach(a => a === current ? a.setAttribute('aria-current','location') : a.removeAttribute('aria-current'));
+  }
+  updateContents();
+  addEventListener('scroll', updateContents, {passive:true});
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelector('.hero video').pause();
+</script>
+</body>
+</html>
